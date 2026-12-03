@@ -1,6 +1,6 @@
 import math
 
-STANDARD_GRAVITY=9.80665  # m/s^2
+STANDARD_GRAVITY = 9.80665  # m/s^2
 
 
 def delta_v(specific_impulse: float, initial_mass: float, final_mass: float) -> float:
